@@ -1,6 +1,6 @@
 {
-  "name": "Mes objets",
-  "short_name": "Mes objets",
+  "name": "Casalbum",
+  "short_name": "Casalbum",
   "description": "Vos objets, leurs factures et leurs garanties.",
   "start_url": "./",
   "scope": "./",
