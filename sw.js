@@ -1,4 +1,4 @@
-const SHELL = `mes-objets-${"0.2.1-mxzva9y2"}`;
+const SHELL = `mes-objets-${"0.2.2-my0ipdk3"}`;
 const HEAVY = 'mes-objets-lecture-1';
 
 self.addEventListener('install', (e) => e.waitUntil(caches.open(SHELL).then((c) => c.addAll(["./","styles.css","manifest.webmanifest","icon-192.png","fonts/gabarito.woff2","fonts/hanken-grotesk.woff2","fonts/spline-sans-mono.woff2","app.js","part-R6UHWJ5W.js","part-LQ54DABB.js","part-ORESWAEN.js","part-H2VV2HOR.js"])).then(() => self.skipWaiting())));
