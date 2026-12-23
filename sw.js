@@ -1,7 +1,7 @@
-const SHELL = `mes-objets-${"0.1.0-mxzcqxft"}`;
+const SHELL = `mes-objets-${"0.2.0-mxzdnjki"}`;
 const HEAVY = 'mes-objets-lecture-1';
 
-self.addEventListener('install', (e) => e.waitUntil(caches.open(SHELL).then((c) => c.addAll(["./","styles.css","manifest.webmanifest","icon-192.png","fonts/gabarito.woff2","fonts/hanken-grotesk.woff2","fonts/spline-sans-mono.woff2","app.js","part-5XOV37HE.js","part-C6WUPUNN.js","part-QPZIOLL6.js","part-HH47U2PH.js"])).then(() => self.skipWaiting())));
+self.addEventListener('install', (e) => e.waitUntil(caches.open(SHELL).then((c) => c.addAll(["./","styles.css","manifest.webmanifest","icon-192.png","fonts/gabarito.woff2","fonts/hanken-grotesk.woff2","fonts/spline-sans-mono.woff2","app.js","part-QPZIOLL6.js","part-6RD2ROXB.js","part-DDGXEKG6.js","part-HH47U2PH.js"])).then(() => self.skipWaiting())));
 // GitHub Pages sert d'autres sites sur la même adresse : on ne touche qu'à nos propres caches.
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys()
   .then((keys) => Promise.all(keys.filter((k) => k.startsWith('mes-objets-') && k !== SHELL && k !== HEAVY).map((k) => caches.delete(k))))
